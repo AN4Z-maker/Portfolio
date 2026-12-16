@@ -1,0 +1,140 @@
+﻿<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anas Adeel — Portfolio</title>
+<style>
+*{box-sizing:border-box}
+:root{--lime:#b1f858;--line:2px solid #eeefea;color-scheme:dark}
+body{margin:0;background:#111310;color:#f5f6f1;font:1rem/1.5 Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+a:focus-visible{outline:3px solid var(--lime);outline-offset:5px}
+header,nav,footer{display:flex;align-items:center;justify-content:space-between}
+header{padding:1rem 5%;border-bottom:var(--line);color:var(--lime)}
+.logo{width:clamp(54px,6vw,88px);aspect-ratio:1;background:url(portfolio-design.png) 6.02% 6.5% / 2722.58% auto;clip-path:circle(46%)}
+nav{gap:clamp(14px,3vw,54px);font-weight:bold;font-size:clamp(.85rem,1.3vw,1.2rem)}
+nav a:hover,[aria-current],footer a:hover,.mail:hover{text-decoration:underline;text-underline-offset:6px}
+main{display:grid;grid-template-columns:2fr 1fr;min-height:calc(100svh - clamp(54px,6vw,88px) - 34px)}
+article{grid-column:2;grid-row:1;border-left:var(--line);padding:clamp(24px,3vw,64px);display:flex;flex-direction:column;align-items:flex-start}
+h1,h2,p{margin:0}
+h1,h2{font-size:clamp(1.7rem,2.7vw,3.8rem);letter-spacing:-.045em;line-height:1.1}
+p{margin-top:1em;max-width:48ch}
+section{width:100%;margin-bottom:2em}
+section:after{content:"";display:block;width:78%;height:3px;background:#589e43;margin-top:1.7rem}
+.mail{display:inline-flex;align-items:center;gap:.6em;margin-top:1em}
+footer{width:100%;margin-top:auto;color:var(--lime);font-weight:bold}
+.hero{padding:5vw;display:flex;flex-direction:column;justify-content:center;overflow:hidden}
+.hero p{margin:0 0 1.2rem;color:var(--lime);font:bold .9rem monospace;text-transform:uppercase;letter-spacing:.1em}
+.hero h1{font-size:10.3vw;letter-spacing:-.085em;line-height:.95}
+span{color:var(--lime)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25vw;margin-top:4vw}
+figure{margin:0;overflow:hidden;position:relative;background:#181b16;align-self:center}
+img{position:absolute;display:block;max-width:none;height:auto}
+.djmu{aspect-ratio:493/460}
+.djmu img{width:342.394%;left:-179.716%;top:-31.9565%}
+.art{aspect-ratio:494/462}
+.art img{width:341.7004%;left:-14.575%;top:-166.6667%}
+.music{aspect-ratio:493/462}
+.music img{width:342.394%;left:-183.367%;top:-166.6667%}
+.gallery figure{border:1px solid #ffffff40;transition:transform .24s}
+.gallery a:hover figure{transform:translateY(-8px)}
+.caption{display:flex;justify-content:space-between;margin-top:.7em;font-weight:bold;font-size:clamp(.78rem,1.15vw,1.3rem)}
+.gallery a:hover{color:var(--lime)}
+main>figure{width:100%}
+[hidden]{display:none}
+@media(max-width:900px){
+main{display:flex;flex-direction:column;min-height:0}
+article{border:0;border-top:var(--line);padding:7vw}
+.hero{padding:12vw 5vw}
+.hero h1{font-size:16vw}
+.gallery{gap:2vw;margin-top:8vw}
+p{max-width:65ch}
+}
+@media(max-width:520px){
+header{padding:12px 4%}
+.gallery{grid-template-columns:1fr;gap:1.6rem}
+.caption{font-size:1rem}
+.gallery figure{aspect-ratio:2}
+.gallery img{transform:translateY(-3%)}
+}
+@media(prefers-reduced-motion:reduce){.gallery figure{transition:none}}
+</style>
+</head>
+<body>
+<header>
+<a href="#forside" class="logo" aria-label="Anas Adeel – Forside"></a>
+<nav aria-label="Projekter">
+<a href="#djmu">Projekt 1</a>
+<a href="#brutalisme">Projekt 2</a>
+<a href="#hyggeskraemsel">Projekt 3</a>
+</nav>
+</header>
+<main id="forside">
+<div class="hero">
+<p>Multimediedesign / Portfolio</p>
+<h1>Anas Adeel<span>.</span></h1>
+<div class="gallery">
+<a href="#djmu"><figure class="djmu"><img src="portfolio-design.png" alt=""></figure><div class="caption">DJMU <span>↗</span></div></a>
+<a href="#brutalisme"><figure class="art"><img src="portfolio-design.png" alt=""></figure><div class="caption">Brutalisme <span>↗</span></div></a>
+<a href="#hyggeskraemsel"><figure class="music"><img src="portfolio-design.png" alt=""></figure><div class="caption">Hyggeskræmsel <span>↗</span></div></a>
+</div>
+</div>
+<article>
+<section>
+<h2>Om mig</h2>
+<p>Hej, jeg hedder Anas Adeel og læser til multimediedesigner på Zealand. Jeg kan godt lide at arbejde med farver, typografi og layout.</p>
+<p>Her kan du se tre af mine projekter, fra en nyhedsside for modeltogsentusiaster til grafikken til en halloweenkoncert.</p>
+</section>
+<section><h2>Programmer</h2><p>Figma &nbsp;/&nbsp; PhpStorm &nbsp;/&nbsp; GitHub</p></section>
+<h2>Kontakt</h2>
+<a class="mail" href="mailto:anab25@edu.zealand.dk"><svg width="21" height="17" viewBox="0 0 21 17" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="1" y="1" width="19" height="15" rx="2"/><path d="M2 3l8.5 7L19 3"/></svg>anab25@edu.zealand.dk</a>
+</article>
+</main>
+<main id="djmu" hidden>
+<figure class="djmu"><img src="portfolio-design.png" alt="Nyheder om Modeljernbanens Dag og Modeltog for alle i blå kort med røde knapper"></figure>
+<article>
+<section><h1>DJMU</h1>
+<p>I et gruppeprojekt redesignede vi Dansk Model Jernbane Unions hjemmeside. Jeg stod for nyhedssiden og præsentationen af foreningens nyhedsarkiv.</p>
+<p>Hver nyhed har et billede, en overskrift, en kort tekst og en tydelig knap. Den faste opbygning gør det lettere at skimme arkivet og finde et arrangement.</p></section>
+<footer><a href="#forside">← Forside</a><a href="#brutalisme">Næste projekt →</a></footer>
+</article>
+</main>
+<main id="brutalisme" hidden>
+<figure class="art"><img src="portfolio-design.png" alt="Sort-hvid hjemmeside med et kornet portræt og store bogstaver for Studenterkunstforening Sjælland"></figure>
+<article>
+<section><h1>Brutalisme</h1>
+<p>Jeg arbejdede med en hjemmeside til Studenterkunstforening Sjælland. Målet var at præsentere foreningen og gøre det nemt at finde udstillinger og events.</p>
+<p>Store overskrifter, skarpe kanter og et kornet sort-hvidt portræt giver siden et råt, brutalistisk udtryk. Den limegrønne pil leder blikket hen til foreningens events.</p></section>
+<footer><a href="#forside">← Forside</a><a href="#hyggeskraemsel">Næste projekt →</a></footer>
+</article>
+</main>
+<main id="hyggeskraemsel" hidden>
+<figure class="music"><img src="portfolio-design.png" alt="Koncertgrafik med græskar, instrumenter og efterårsblade under en mørkeblå nattehimmel"></figure>
+<article>
+<section><h1>Hyggeskræmsel</h1>
+<p>Jeg lavede grafik til hjemmesiden for musikskolens halloweenkoncert for børn og voksne. Jeg ville gerne skabe en stemning, der var både hyggelig og lidt uhyggelig.</p>
+<p>Jeg kombinerede en mørkeblå nattehimmel med varme efterårsfarver. Græskar og blade indrammer titlen, mens guitaren og klavertangenterne viser, at det er en koncert.</p></section>
+<footer><a href="#forside">← Forside</a><a href="#djmu">Første projekt →</a></footer>
+</article>
+</main>
+<script>
+const pages = [...document.querySelectorAll('main')];
+function showPage() {
+    const current = pages.find(page => '#' + page.id === location.hash) || pages[0];
+    for (const page of pages) page.hidden = page !== current;
+    for (const link of document.querySelectorAll('header a')) {
+        if (link.hash === '#' + current.id) link.setAttribute('aria-current', 'page');
+        else link.removeAttribute('aria-current');
+    }
+    const heading = current.querySelector('h1');
+    document.title = current === pages[0] ? 'Anas Adeel — Portfolio' : heading.textContent + ' — Anas Adeel';
+    heading.tabIndex = -1;
+    heading.focus({preventScroll:true});
+    window.scrollTo(0, 0);
+}
+window.addEventListener('hashchange', showPage);
+showPage();
+</script>
+</body>
+</html>
